@@ -39,7 +39,7 @@ wfLoadExtension( 'LeastPrivilegeGroups' );
 Once it loads, `bureaucrat` can't change user groups any more, so right after
 you enable it, put yourself in `rights-manager` with
 
-```
+```sh
 php maintenance/run.php createAndPromote --force --custom-groups rights-manager <your user name>
 ```
 
