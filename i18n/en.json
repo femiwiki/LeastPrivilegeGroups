@@ -1,0 +1,34 @@
+{
+	"@metadata": {
+		"authors": [
+			"Femiwiki Team"
+		]
+	},
+	"leastprivilegegroups-desc": "Splits the rights of sysop and bureaucrat into small user groups named after their jobs",
+	"group-rights-manager": "Rights managers",
+	"group-rights-manager-member": "{{GENDER:$1|rights manager}}",
+	"group-deleter": "Deleters",
+	"group-deleter-member": "{{GENDER:$1|deleter}}",
+	"group-blocker": "Blockers",
+	"group-blocker-member": "{{GENDER:$1|blocker}}",
+	"group-protector": "Protectors",
+	"group-protector-member": "{{GENDER:$1|protector}}",
+	"group-renamer": "Renamers",
+	"group-renamer-member": "{{GENDER:$1|renamer}}",
+	"group-site-config": "Site configurators",
+	"group-site-config-member": "{{GENDER:$1|site configurator}}",
+	"group-oath-admin": "Two-factor authentication administrators",
+	"group-oath-admin-member": "{{GENDER:$1|two-factor authentication administrator}}",
+	"group-patroller": "Patrollers",
+	"group-patroller-member": "{{GENDER:$1|patroller}}",
+	"group-rollbacker": "Rollbackers",
+	"group-rollbacker-member": "{{GENDER:$1|rollbacker}}",
+	"group-abusefilter": "Edit filter managers",
+	"group-abusefilter-member": "{{GENDER:$1|edit filter manager}}",
+	"group-replacer": "Replacers",
+	"group-replacer-member": "{{GENDER:$1|replacer}}",
+	"group-mentor-manager": "Mentor managers",
+	"group-mentor-manager-member": "{{GENDER:$1|mentor manager}}",
+	"group-newsletter-manager": "Newsletter managers",
+	"group-newsletter-manager-member": "{{GENDER:$1|newsletter manager}}"
+}

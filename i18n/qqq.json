@@ -1,0 +1,34 @@
+{
+	"@metadata": {
+		"authors": [
+			"Femiwiki Team"
+		]
+	},
+	"leastprivilegegroups-desc": "{{desc|name=LeastPrivilegeGroups|url=https://github.com/femiwiki/LeastPrivilegeGroups}}",
+	"group-rights-manager": "{{doc-group|rights-manager}}",
+	"group-rights-manager-member": "{{doc-group|rights-manager|member}}",
+	"group-deleter": "{{doc-group|deleter}}",
+	"group-deleter-member": "{{doc-group|deleter|member}}",
+	"group-blocker": "{{doc-group|blocker}}",
+	"group-blocker-member": "{{doc-group|blocker|member}}",
+	"group-protector": "{{doc-group|protector}}",
+	"group-protector-member": "{{doc-group|protector|member}}",
+	"group-renamer": "{{doc-group|renamer}}",
+	"group-renamer-member": "{{doc-group|renamer|member}}",
+	"group-site-config": "{{doc-group|site-config}}",
+	"group-site-config-member": "{{doc-group|site-config|member}}",
+	"group-oath-admin": "{{doc-group|oath-admin}}",
+	"group-oath-admin-member": "{{doc-group|oath-admin|member}}",
+	"group-patroller": "{{doc-group|patroller}}",
+	"group-patroller-member": "{{doc-group|patroller|member}}",
+	"group-rollbacker": "{{doc-group|rollbacker}}",
+	"group-rollbacker-member": "{{doc-group|rollbacker|member}}",
+	"group-abusefilter": "{{doc-group|abusefilter}}",
+	"group-abusefilter-member": "{{doc-group|abusefilter|member}}",
+	"group-replacer": "{{doc-group|replacer}}",
+	"group-replacer-member": "{{doc-group|replacer|member}}",
+	"group-mentor-manager": "{{doc-group|mentor-manager}}",
+	"group-mentor-manager-member": "{{doc-group|mentor-manager|member}}",
+	"group-newsletter-manager": "{{doc-group|newsletter-manager}}",
+	"group-newsletter-manager-member": "{{doc-group|newsletter-manager|member}}"
+}

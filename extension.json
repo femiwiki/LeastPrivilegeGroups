@@ -1,0 +1,119 @@
+{
+	"name": "LeastPrivilegeGroups",
+	"version": "0.1.0",
+	"author": "[https://femiwiki.com/ Femiwiki Team]",
+	"url": "https://github.com/femiwiki/LeastPrivilegeGroups",
+	"descriptionmsg": "leastprivilegegroups-desc",
+	"license-name": "GPL-2.0-or-later",
+	"type": "other",
+	"requires": {
+		"MediaWiki": ">= 1.46.0"
+	},
+	"AutoloadNamespaces": {
+		"MediaWiki\\Extension\\LeastPrivilegeGroups\\": "src/"
+	},
+	"MessagesDirs": {
+		"LeastPrivilegeGroups": [
+			"i18n"
+		]
+	},
+	"callback": "MediaWiki\\Extension\\LeastPrivilegeGroups\\Registration::onRegistration",
+	"config": {
+		"LeastPrivilegeGroupsEmptiedGroups": {
+			"value": [
+				"sysop",
+				"bureaucrat"
+			],
+			"description": "Groups whose rights, and the groups they can add or remove, are taken away after every extension has registered. Members stay in them but get nothing from them."
+		}
+	},
+	"GroupPermissions": {
+		"rights-manager": {
+			"userrights": true
+		},
+		"deleter": {
+			"delete": true,
+			"bigdelete": true,
+			"undelete": true,
+			"nuke": true,
+			"mergehistory": true,
+			"suppressredirect": true
+		},
+		"blocker": {
+			"block": true,
+			"blockemail": true,
+			"unblockself": true,
+			"disableaccount": true
+		},
+		"protector": {
+			"protect": true,
+			"editprotected": true,
+			"stablesettings": true,
+			"movestable": true,
+			"tboverride": true,
+			"titleblacklistlog": true
+		},
+		"renamer": {
+			"renameuser": true,
+			"override-antispoof": true
+		},
+		"site-config": {
+			"editinterface": true,
+			"editsitejson": true,
+			"edituserjson": true,
+			"interwiki": true,
+			"managechangetags": true,
+			"deletechangetags": true
+		},
+		"oath-admin": {
+			"oathauth-disable-for-user": true,
+			"oathauth-recover-for-user": true,
+			"oathauth-verify-user": true,
+			"oathauth-view-log": true
+		},
+		"patroller": {
+			"patrol": true,
+			"autopatrol": true,
+			"review": true,
+			"autoreview": true,
+			"unwatchedpages": true
+		},
+		"rollbacker": {
+			"rollback": true
+		},
+		"abusefilter": {
+			"abusefilter-modify": true,
+			"abusefilter-modify-restricted": true,
+			"abusefilter-revert": true,
+			"abusefilter-view-private": true,
+			"abusefilter-log-private": true,
+			"abusefilter-modify-blocked-external-domains": true
+		},
+		"replacer": {
+			"replacetext": true
+		},
+		"mentor-manager": {
+			"setmentor": true,
+			"managementors": true
+		},
+		"newsletter-manager": {
+			"newsletter-create": true,
+			"newsletter-delete": true,
+			"newsletter-manage": true,
+			"newsletter-restore": true
+		}
+	},
+	"AddGroups": {
+		"patroller": [
+			"autoreview",
+			"editor"
+		]
+	},
+	"RemoveGroups": {
+		"patroller": [
+			"autoreview",
+			"editor"
+		]
+	},
+	"manifest_version": 2
+}
