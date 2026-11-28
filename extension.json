@@ -24,96 +24,91 @@
 				"sysop",
 				"bureaucrat"
 			],
-			"description": "Groups whose rights, and the groups they can add or remove, are taken away after every extension has registered. Members stay in them but get nothing from them."
+			"description": "Groups whose rights, and the groups they can add or remove, are moved to the groups in $wgLeastPrivilegeGroupsGroups or dropped. Members stay in them but get nothing from them."
+		},
+		"LeastPrivilegeGroupsGroups": {
+			"value": {
+				"rights-manager": [
+					"userrights"
+				],
+				"deleter": [
+					"delete",
+					"bigdelete",
+					"undelete",
+					"nuke",
+					"mergehistory",
+					"suppressredirect"
+				],
+				"blocker": [
+					"block",
+					"blockemail",
+					"unblockself",
+					"disableaccount"
+				],
+				"protector": [
+					"protect",
+					"editprotected",
+					"stablesettings",
+					"movestable",
+					"tboverride",
+					"titleblacklistlog"
+				],
+				"renamer": [
+					"renameuser",
+					"override-antispoof"
+				],
+				"site-config": [
+					"editinterface",
+					"editsitejson",
+					"edituserjson",
+					"interwiki",
+					"managechangetags",
+					"deletechangetags"
+				],
+				"oath-admin": [
+					"oathauth-disable-for-user",
+					"oathauth-recover-for-user",
+					"oathauth-verify-user",
+					"oathauth-view-log"
+				],
+				"patroller": [
+					"patrol",
+					"autopatrol",
+					"review",
+					"autoreview",
+					"unwatchedpages"
+				],
+				"rollbacker": [
+					"rollback"
+				],
+				"abusefilter": [
+					"abusefilter-modify",
+					"abusefilter-modify-restricted",
+					"abusefilter-revert",
+					"abusefilter-view-private",
+					"abusefilter-log-private",
+					"abusefilter-modify-blocked-external-domains"
+				],
+				"replacer": [
+					"replacetext"
+				],
+				"mentor-manager": [
+					"setmentor",
+					"managementors"
+				],
+				"newsletter-manager": [
+					"newsletter-create",
+					"newsletter-delete",
+					"newsletter-manage",
+					"newsletter-restore"
+				]
+			},
+			"description": "The groups to create and the rights each takes over from the emptied groups. A group gets a right only if an emptied group had it, so rights of extensions that aren't installed go nowhere."
+		},
+		"LeastPrivilegeGroupsGroupChanger": {
+			"value": "patroller",
+			"description": "The group that takes over the groups the emptied groups could add or remove, or null for none."
 		}
-	},
-	"GroupPermissions": {
-		"rights-manager": {
-			"userrights": true
-		},
-		"deleter": {
-			"delete": true,
-			"bigdelete": true,
-			"undelete": true,
-			"nuke": true,
-			"mergehistory": true,
-			"suppressredirect": true
-		},
-		"blocker": {
-			"block": true,
-			"blockemail": true,
-			"unblockself": true,
-			"disableaccount": true
-		},
-		"protector": {
-			"protect": true,
-			"editprotected": true,
-			"stablesettings": true,
-			"movestable": true,
-			"tboverride": true,
-			"titleblacklistlog": true
-		},
-		"renamer": {
-			"renameuser": true,
-			"override-antispoof": true
-		},
-		"site-config": {
-			"editinterface": true,
-			"editsitejson": true,
-			"edituserjson": true,
-			"interwiki": true,
-			"managechangetags": true,
-			"deletechangetags": true
-		},
-		"oath-admin": {
-			"oathauth-disable-for-user": true,
-			"oathauth-recover-for-user": true,
-			"oathauth-verify-user": true,
-			"oathauth-view-log": true
-		},
-		"patroller": {
-			"patrol": true,
-			"autopatrol": true,
-			"review": true,
-			"autoreview": true,
-			"unwatchedpages": true
-		},
-		"rollbacker": {
-			"rollback": true
-		},
-		"abusefilter": {
-			"abusefilter-modify": true,
-			"abusefilter-modify-restricted": true,
-			"abusefilter-revert": true,
-			"abusefilter-view-private": true,
-			"abusefilter-log-private": true,
-			"abusefilter-modify-blocked-external-domains": true
-		},
-		"replacer": {
-			"replacetext": true
-		},
-		"mentor-manager": {
-			"setmentor": true,
-			"managementors": true
-		},
-		"newsletter-manager": {
-			"newsletter-create": true,
-			"newsletter-delete": true,
-			"newsletter-manage": true,
-			"newsletter-restore": true
-		}
-	},
-	"AddGroups": {
-		"patroller": [
-			"autoreview",
-			"editor"
-		]
-	},
-	"RemoveGroups": {
-		"patroller": [
-			"autoreview",
-			"editor"
-		]
 	},
 	"manifest_version": 2
 }

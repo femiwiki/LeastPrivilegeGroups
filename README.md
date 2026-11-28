@@ -27,8 +27,9 @@ until the wiki gives them to a group.
 | `mentor-manager` | setmentor, managementors |
 | `newsletter-manager` | newsletter-create, newsletter-delete, newsletter-manage, newsletter-restore |
 
-Site JavaScript and CSS stay with core's `interface-admin`. Rights from
-extensions that aren't installed do nothing.
+A group gets a right only if `sysop` or `bureaucrat` had it, so rights of
+extensions that aren't installed go nowhere, and a group left with no rights
+doesn't exist. Site JavaScript and CSS stay with core's `interface-admin`.
 
 ## Installation
 
@@ -45,11 +46,15 @@ php maintenance/run.php createAndPromote --force --custom-groups rights-manager 
 
 ## Configuration
 
-`$wgLeastPrivilegeGroupsEmptiedGroups` (default `[ 'sysop', 'bureaucrat' ]`)
-lists the groups that lose their rights and the groups they can add or remove.
-The extension takes them away in its registration callback, which runs after
-every extension has added its rights, so rights an extension adds to `sysop` by
-default are taken away too. Members stay in these groups but get nothing from
-them.
+- `$wgLeastPrivilegeGroupsEmptiedGroups` (default `[ 'sysop', 'bureaucrat' ]`):
+  the groups that lose their rights and the groups they can add or remove.
+  Members stay in them but get nothing from them.
+- `$wgLeastPrivilegeGroupsGroups`: the table above, as group name to rights.
+- `$wgLeastPrivilegeGroupsGroupChanger` (default `'patroller'`): the group that
+  takes over the groups the emptied groups could add or remove (for example
+  FlaggedRevs' `editor`). `null` drops them.
 
-Change the rights of the new groups with `$wgGroupPermissions` as usual.
+The extension does this in its registration callback, which runs after every
+extension has added its rights, so rights an extension gives `sysop` by default
+move too. A right that no group in the table takes goes nowhere. Give it to a
+group with `$wgGroupPermissions` as usual.

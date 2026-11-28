@@ -12,6 +12,8 @@ class RegistrationTest extends MediaWikiUnitTestCase {
 
 	private const GLOBALS = [
 		'wgLeastPrivilegeGroupsEmptiedGroups',
+		'wgLeastPrivilegeGroupsGroups',
+		'wgLeastPrivilegeGroupsGroupChanger',
 		'wgGroupPermissions',
 		'wgAddGroups',
 		'wgRemoveGroups',
@@ -35,23 +37,36 @@ class RegistrationTest extends MediaWikiUnitTestCase {
 		parent::tearDown();
 	}
 
-	public function testEmptiesOnlyTheConfiguredGroups(): void {
+	public function testMovesHeldRightsAndEmptiesTheGroups(): void {
 		$GLOBALS['wgLeastPrivilegeGroupsEmptiedGroups'] = [ 'sysop', 'bureaucrat' ];
-		$GLOBALS['wgGroupPermissions'] = [
-			'sysop' => [ 'delete' => true, 'editwidgets' => true ],
-			'bureaucrat' => [ 'userrights' => true ],
-			'deleter' => [ 'delete' => true ],
+		$GLOBALS['wgLeastPrivilegeGroupsGroups'] = [
+			'deleter' => [ 'delete', 'nuke' ],
+			'rights-manager' => [ 'userrights' ],
+			'newsletter-manager' => [ 'newsletter-create' ],
 		];
-		$GLOBALS['wgAddGroups'] = [ 'sysop' => [ 'editor' ], 'patroller' => [ 'editor' ] ];
+		$GLOBALS['wgLeastPrivilegeGroupsGroupChanger'] = 'patroller';
+		$GLOBALS['wgGroupPermissions'] = [
+			'sysop' => [ 'delete' => true, 'nuke' => false, 'editwidgets' => true ],
+			'bureaucrat' => [ 'userrights' => true ],
+			'user' => [ 'edit' => true ],
+		];
+		$GLOBALS['wgAddGroups'] = [
+			'sysop' => [ 'editor', 'upwizcampeditors' => false ],
+			'bureaucrat' => [ 'sysop', 'bot' ],
+		];
 		$GLOBALS['wgRemoveGroups'] = [ 'sysop' => [ 'editor' ] ];
 		$GLOBALS['wgGroupsAddToSelf'] = [ 'bureaucrat' => [ 'sysop' ] ];
 		$GLOBALS['wgGroupsRemoveFromSelf'] = [];
 
 		Registration::onRegistration();
 
-		$this->assertSame( [ 'deleter' => [ 'delete' => true ] ], $GLOBALS['wgGroupPermissions'] );
-		$this->assertSame( [ 'patroller' => [ 'editor' ] ], $GLOBALS['wgAddGroups'] );
-		$this->assertSame( [], $GLOBALS['wgRemoveGroups'] );
+		$this->assertSame( [
+			'user' => [ 'edit' => true ],
+			'deleter' => [ 'delete' => true ],
+			'rights-manager' => [ 'userrights' => true ],
+		], $GLOBALS['wgGroupPermissions'] );
+		$this->assertSame( [ 'patroller' => [ 'editor', 'bot' ] ], $GLOBALS['wgAddGroups'] );
+		$this->assertSame( [ 'patroller' => [ 'editor' ] ], $GLOBALS['wgRemoveGroups'] );
 		$this->assertSame( [], $GLOBALS['wgGroupsAddToSelf'] );
 	}
 }

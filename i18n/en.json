@@ -4,7 +4,7 @@
 			"Femiwiki Team"
 		]
 	},
-	"leastprivilegegroups-desc": "Splits the rights of sysop and bureaucrat into small user groups named after their jobs",
+	"leastprivilegegroups-desc": "Moves the rights of sysop and bureaucrat to small user groups named after their jobs",
 	"group-rights-manager": "Rights managers",
 	"group-rights-manager-member": "{{GENDER:$1|rights manager}}",
 	"group-deleter": "Deleters",
