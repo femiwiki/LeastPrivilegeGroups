@@ -1,0 +1,42 @@
+{
+	"@metadata": {
+		"authors": [
+			"Femiwiki Team"
+		]
+	},
+	"leastprivilegegroups-desc": "관리자와 사무관의 권한을 하는 일별로 작은 사용자 그룹으로 나눕니다",
+	"group-rights-manager": "권한 조정자",
+	"group-rights-manager-member": "{{GENDER:$1|권한 조정자}}",
+	"group-deleter": "삭제자",
+	"group-deleter-member": "{{GENDER:$1|삭제자}}",
+	"group-importer": "가져오기 사용자",
+	"group-importer-member": "{{GENDER:$1|가져오기 사용자}}",
+	"group-blocker": "차단자",
+	"group-blocker-member": "{{GENDER:$1|차단자}}",
+	"group-protector": "문서 보호자",
+	"group-protector-member": "{{GENDER:$1|문서 보호자}}",
+	"group-renamer": "계정명 변경자",
+	"group-renamer-member": "{{GENDER:$1|계정명 변경자}}",
+	"group-message-editor": "인터페이스 편집자",
+	"group-message-editor-member": "{{GENDER:$1|인터페이스 편집자}}",
+	"group-json-editor": "사이트 JSON 편집자",
+	"group-json-editor-member": "{{GENDER:$1|사이트 JSON 편집자}}",
+	"group-interwiki-editor": "인터위키 편집자",
+	"group-interwiki-editor-member": "{{GENDER:$1|인터위키 편집자}}",
+	"group-tag-manager": "태그 관리자",
+	"group-tag-manager-member": "{{GENDER:$1|태그 관리자}}",
+	"group-oath-admin": "2단계 인증 관리자",
+	"group-oath-admin-member": "{{GENDER:$1|2단계 인증 관리자}}",
+	"group-patroller": "점검자",
+	"group-patroller-member": "{{GENDER:$1|점검자}}",
+	"group-rollbacker": "일괄 되돌리기 기능 사용자",
+	"group-rollbacker-member": "{{GENDER:$1|일괄 되돌리기 기능 사용자}}",
+	"group-abusefilter": "편집 필터 편집자",
+	"group-abusefilter-member": "{{GENDER:$1|편집 필터 편집자}}",
+	"group-text-replacer": "문자열 찾아 바꾸기 사용자",
+	"group-text-replacer-member": "{{GENDER:$1|문자열 찾아 바꾸기 사용자}}",
+	"group-mentor-manager": "멘토 관리자",
+	"group-mentor-manager-member": "{{GENDER:$1|멘토 관리자}}",
+	"group-newsletter-manager": "뉴스레터 관리자",
+	"group-newsletter-manager-member": "{{GENDER:$1|뉴스레터 관리자}}"
+}
