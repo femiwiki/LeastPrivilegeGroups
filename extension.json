@@ -37,7 +37,14 @@
 					"undelete",
 					"nuke",
 					"mergehistory",
-					"suppressredirect"
+					"suppressredirect",
+					"browsearchive",
+					"deletedhistory",
+					"deletedtext"
+				],
+				"importer": [
+					"import",
+					"importupload"
 				],
 				"blocker": [
 					"block",
@@ -93,9 +100,12 @@
 					"abusefilter-revert",
 					"abusefilter-view-private",
 					"abusefilter-log-private",
-					"abusefilter-modify-blocked-external-domains"
+					"abusefilter-modify-blocked-external-domains",
+					"abusefilter-log-detail",
+					"abusefilter-access-protected-vars",
+					"abusefilter-protected-vars-log"
 				],
-				"replacer": [
+				"text-replacer": [
 					"replacetext"
 				],
 				"mentor-manager": [

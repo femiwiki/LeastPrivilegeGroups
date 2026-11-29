@@ -14,7 +14,8 @@ until the wiki gives them to a group.
 | Group | Rights |
 | --- | --- |
 | `rights-manager` | userrights |
-| `deleter` | delete, bigdelete, undelete, nuke, mergehistory, suppressredirect |
+| `deleter` | delete, bigdelete, undelete, nuke, mergehistory, suppressredirect, browsearchive, deletedhistory, deletedtext |
+| `importer` | import, importupload |
 | `blocker` | block, blockemail, unblockself, disableaccount |
 | `protector` | protect, editprotected, stablesettings, movestable, tboverride, titleblacklistlog |
 | `renamer` | renameuser, override-antispoof |
@@ -25,8 +26,8 @@ until the wiki gives them to a group.
 | `oath-admin` | oathauth-disable-for-user, oathauth-recover-for-user, oathauth-verify-user, oathauth-view-log |
 | `patroller` | patrol, autopatrol, review, autoreview, unwatchedpages; adds and removes `editor` and `autoreview` |
 | `rollbacker` | rollback |
-| `abusefilter` | abusefilter-modify, abusefilter-modify-restricted, abusefilter-revert, abusefilter-view-private, abusefilter-log-private, abusefilter-modify-blocked-external-domains |
-| `replacer` | replacetext |
+| `abusefilter` | abusefilter-modify, abusefilter-modify-restricted, abusefilter-revert, abusefilter-view-private, abusefilter-log-private, abusefilter-modify-blocked-external-domains, abusefilter-log-detail, abusefilter-access-protected-vars, abusefilter-protected-vars-log |
+| `text-replacer` | replacetext |
 | `mentor-manager` | setmentor, managementors |
 | `newsletter-manager` | newsletter-create, newsletter-delete, newsletter-manage, newsletter-restore |
 
