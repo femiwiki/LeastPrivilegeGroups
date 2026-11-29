@@ -40,7 +40,9 @@
 					"suppressredirect",
 					"browsearchive",
 					"deletedhistory",
-					"deletedtext"
+					"deletedtext",
+					"deleterevision",
+					"deletelogentry"
 				],
 				"importer": [
 					"import",
