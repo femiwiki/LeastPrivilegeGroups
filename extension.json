@@ -57,11 +57,17 @@
 					"renameuser",
 					"override-antispoof"
 				],
-				"site-config": [
-					"editinterface",
+				"message-editor": [
+					"editinterface"
+				],
+				"json-editor": [
 					"editsitejson",
-					"edituserjson",
-					"interwiki",
+					"edituserjson"
+				],
+				"interwiki-editor": [
+					"interwiki"
+				],
+				"tag-manager": [
 					"managechangetags",
 					"deletechangetags"
 				],

@@ -18,7 +18,10 @@ until the wiki gives them to a group.
 | `blocker` | block, blockemail, unblockself, disableaccount |
 | `protector` | protect, editprotected, stablesettings, movestable, tboverride, titleblacklistlog |
 | `renamer` | renameuser, override-antispoof |
-| `site-config` | editinterface, editsitejson, edituserjson, interwiki, managechangetags, deletechangetags |
+| `message-editor` | editinterface |
+| `json-editor` | editsitejson, edituserjson |
+| `interwiki-editor` | interwiki |
+| `tag-manager` | managechangetags, deletechangetags |
 | `oath-admin` | oathauth-disable-for-user, oathauth-recover-for-user, oathauth-verify-user, oathauth-view-log |
 | `patroller` | patrol, autopatrol, review, autoreview, unwatchedpages; adds and removes `editor` and `autoreview` |
 | `rollbacker` | rollback |
