@@ -1,7 +1,6 @@
 ---
-# GitHub starts no workflows for a pull request GITHUB_TOKEN opens, so the
-# release pull request is opened as the femiwiki-pat-owner app to get its
-# checks like any other.
+# Opened as the femiwiki-pat-owner app: GitHub starts no workflows for a
+# pull request that GITHUB_TOKEN opens
 name: Release Please
 on:
   push:
