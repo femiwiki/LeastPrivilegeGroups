@@ -1,5 +1,10 @@
 {
 	"files": {
-		"includes": ["**", "!i18n", "!extension.json"]
+		"includes": [
+			"**",
+			"!i18n",
+			"!extension.json",
+			"!.release-please-manifest.json"
+		]
 	}
 }
