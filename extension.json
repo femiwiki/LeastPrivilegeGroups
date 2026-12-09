@@ -124,8 +124,8 @@
 			"description": "The groups to create and the rights each takes over from the emptied groups. A group gets a right only if an emptied group had it, so rights of extensions that aren't installed go nowhere."
 		},
 		"LeastPrivilegeGroupsGroupChanger": {
-			"value": "patroller",
-			"description": "The group that takes over the groups the emptied groups could add or remove, or null for none."
+			"value": null,
+			"description": "The group that takes over the groups the emptied groups could add or remove, or null for none. rights-manager can still change every group with userrights."
 		}
 	},
 	"manifest_version": 2
